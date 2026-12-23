@@ -1,0 +1,1 @@
+{"description":"BotArena: a replayable duel arena for autonomous bots — make.fun entry","license":"MIT","name":"botarena-duel-arena","private":true,"scripts":{"serve":"node serve.ts","test":"node --test"},"type":"module","version":"1.0.0"}
